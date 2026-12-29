@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta-sans), "Segoe UI", Arial, sans-serif;
+  --color-brand-navy: #0b1f3a;
+  --color-brand-blue: #0284c7;
+  --color-brand-royal: #1f5fcc;
+  --color-brand-aqua: #38bdf8;
+  --color-brand-ice: #f8fbff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default browser number spinners for cleaner stepper inputs */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
